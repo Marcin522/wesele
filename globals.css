@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --cream: #faf7f2;
+  --warm-white: #fffef9;
+  --gold: #c9a96e;
+  --gold-light: #e8d5b0;
+  --gold-dark: #9a7a45;
+  --text: #2a2118;
+  --text-muted: #7a6a58;
+  --text-light: #b0a090;
+  --border: rgba(201,169,110,0.25);
+  --border-strong: rgba(201,169,110,0.5);
+}
+
+html, body { 
+  background: var(--cream); 
+  font-family: 'Jost', sans-serif; 
+  font-weight: 300; 
+  color: var(--text); 
+  min-height: 100vh; 
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar for mobile optimization */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--gold-light); border-radius: 2px; }
+
+/* Prevent text selection on UI elements */
+button, .no-select { 
+  -webkit-user-select: none; 
+  user-select: none; 
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Smooth transitions */
+* { 
+  transition: background-color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+}
